@@ -47,3 +47,5 @@ Contributeur: Alpha Amadou
 
 12. il a ajouté  une image dans la page geographie_guinee.html et adaptement du style css par rapport à l'image en ajoutant du flex sur la section
 ---
+
+13. Ammadou a ajouter une image de statue dans la page culture_p.html et changment du alt de l'image de la page culture_p.html et geographie.html
