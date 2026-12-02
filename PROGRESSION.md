@@ -40,3 +40,5 @@ Contributeur: Alpha Amadou
 8. il a modifier le designe le bouton de l'acceuil
 
 9. il a ajouter du contenu dans la page histoire_pays.html et une image du premier president de la guinee (Sécou touré)
+
+10. il a ajouté la page culture et geographie avec du texte brute comme contenu.
