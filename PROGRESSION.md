@@ -36,3 +36,5 @@ Contributeur: Alpha Amadou
 ---
 
 7. il a ajouter de l'espace entre l'image de la page et le bouton decouvrir
+
+8. il a modifier le designe le bouton de l'acceuil
