@@ -24,3 +24,4 @@ Contributeur: Alpha Amadou
 
 1. Amadou a créé la page d'acceuil
 
+2. Il a ajouter une image dans la page d'acceuil et une feuille css avec des proprité pour la première page
