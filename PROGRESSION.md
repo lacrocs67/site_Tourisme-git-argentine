@@ -53,3 +53,4 @@ Contributeur: Alpha Amadou
 14. il a aussi ajouter une taille a l'image de statue dans la page culture
 
 
+15. Amadou a ajouter deux image dans la page culture et a adapter son css
