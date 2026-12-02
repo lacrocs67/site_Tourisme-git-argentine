@@ -27,3 +27,5 @@ Contributeur: Alpha Amadou
 2. Il a ajouter une image dans la page d'acceuil et une feuille css avec des proprité pour la première page
 
 3. il Ajout de la page identité du pays
+
+4. il a ajouter du contenu dans la page identié du pays et ameliorer le css en fonction de la page identité du pays
