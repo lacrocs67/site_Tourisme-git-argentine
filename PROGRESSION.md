@@ -49,3 +49,7 @@ Contributeur: Alpha Amadou
 ---
 
 13. Ammadou a ajouter une image de statue dans la page culture_p.html et changment du alt de l'image de la page culture_p.html et geographie.html
+
+14. il a aussi ajouter une taille a l'image de statue dans la page culture
+
+
