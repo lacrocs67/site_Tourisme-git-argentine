@@ -23,4 +23,3 @@ Contributeur: Alpha Amadou
 3. Quand j'ai utilisé le commit sous forme de bouton j'ai eu une erreur car j'ai oublié  de mettre un git add et quand j'ai fait git add . et sa a marcher pourr mon camarade qui a mit git pull -->
 
 
-
