@@ -22,4 +22,5 @@ Contributeur: Alpha Amadou
 ![alt text](img/{D99EEED4-6E33-4CFB-82C8-CEEA9D264F8A}.png)
 3. Quand j'ai utilisé le commit sous forme de bouton j'ai eu une erreur car j'ai oublié  de mettre un git add et quand j'ai fait git add . et sa a marcher pourr mon camarade qui a mit git pull -->
 
+1. Amadou a créé la page d'acceuil
 
