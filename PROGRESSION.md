@@ -42,3 +42,5 @@ Contributeur: Alpha Amadou
 9. il a ajouter du contenu dans la page histoire_pays.html et une image du premier president de la guinee (Sécou touré)
 
 10. il a ajouté la page culture et geographie avec du texte brute comme contenu.
+
+11. Amadou a aussi ajouté un titre dans le document culture_p.htl et geographie_guinee.html
