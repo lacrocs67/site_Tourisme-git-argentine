@@ -34,3 +34,5 @@ Contributeur: Alpha Amadou
 
 6. Amadou a ajouter un lien dans la page identité pour acceder a la page histoire
 ---
+
+7. il a ajouter de l'espace entre l'image de la page et le bouton decouvrir
