@@ -31,3 +31,6 @@ Contributeur: Alpha Amadou
 4. il a ajouter du contenu dans la page identié du pays et ameliorer le css en fonction de la page identité du pays
 
 5. il a remplacer la page identite_pays.html par une copie
+
+6. Amadou a ajouter un lien dans la page identité pour acceder a la page histoire
+---
