@@ -44,3 +44,6 @@ Contributeur: Alpha Amadou
 10. il a ajouté la page culture et geographie avec du texte brute comme contenu.
 
 11. Amadou a aussi ajouté un titre dans le document culture_p.htl et geographie_guinee.html
+
+12. il a ajouté  une image dans la page geographie_guinee.html et adaptement du style css par rapport à l'image en ajoutant du flex sur la section
+---
